@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/estilo_conversor_de_unidades.css">
+    <title>Conversor de Temperatura</title>
+</head>
+<body>
+    <h1>Conversor de Temperatura</h1>
+    <section id="fundo">
+        <p>
+            Selecione a medida da temperatura local:
+        </p>
+
+        <p>
+            <input type="radio" name="seletor_temperatura" id="seletor_temperatura_celsius" value="celsius">
+            <label for="seletor_temperatura_celsius">Celsius</label>
+        </p>
+        <p>
+            <input type="radio" name="seletor_temperatura" id="seletor_temperatura_fahrenheit" value="fahrenheit">
+            <label for="seletor_temperatura_fahrenheit">Fahrenheit</label>
+        </p>
+        <p>
+            <input type="radio" name="seletor_temperatura" id="seletor_temperatura_kelvin" value="kelvin">
+            <label for="seletor_temperatura_kelvin">Kelvin</label>
+        </p>
+        <p>
+            Digite a temperatura: <input type="number" name="valor_temperatura" id="valor_temperatura" placeholder="Ex: 27"> <br>
+        </p>
+        <p>
+            Selecione em qual medida você quer a conversão: <br>
+        </p>
+        <p>
+            <input type="radio" name="seletor_conversao_temperatura" id="seletor_conversao_temperatura_celsius" value="celsius">
+            <label for="seletor_conversao_temperatura_celsius">Celsius</label>
+        </p>
+        <p>
+            <input type="radio" name="seletor_conversao_temperatura" id="seletor_conversao_temperatura_fahrenheit" value="fahrenheit">
+            <label for="seletor_conversao_temperatura_fahrenheit">Fahrenheit</label>
+        </p>
+        <p>
+            <input type="radio" name="seletor_conversao_temperatura" id="seletor_conversao_temperatura_kelvin" value="kelvin">
+            <label for="seletor_conversao_temperatura_kelvin">Kelvin</label>
+        </p>
+
+        <input type="button" value="Converter" id="botao_converter"> <br>
+
+        <p id="resultado">
+
+        </p>
+    </section>
+
+    <script src="js/codigo_conversor_de_unidades.js"></script>
+</body>
+</html>
